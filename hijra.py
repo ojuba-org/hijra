@@ -131,7 +131,7 @@ def hijri_to_absolute (Y, M, D):
 
 def hijri_month_days_(y,m):
    """Return the number of days in a given hijri month M in a given Y"""
-   return hijri_to_absolute(y+m/12,m%12+1,1)-hijri_to_absolute(y,m,1)
+   return hijri_to_absolute(y+m//12,m%12+1,1)-hijri_to_absolute(y,m,1)
 
 # TEST: PASSED
 #def test_hijri_to_absolute_v_month_days():
